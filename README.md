@@ -1072,3 +1072,11 @@ Finally, another thank you to all the configs I took inspiration from (only one 
 
 [dots-repo]: https://github.com/caelestia-dots/caelestia
 [discord]: https://caelestiashell.com/discord
+
+## Menu de sessão na tela de bloqueio
+
+Menu de sessão sobre a tela de bloqueio, aberto por gesto de
+arrasto na borda direita, com acesso por `Meta+Alt+C`, `Esc` e
+clique fora. Botões: desligar, GIF, hibernar, Gamescope e
+reiniciar. Documentação completa em
+[docs/lock-menu.md](docs/lock-menu.md).

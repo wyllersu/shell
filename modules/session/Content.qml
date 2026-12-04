@@ -5,6 +5,7 @@ import Quickshell
 import Caelestia
 import Caelestia.Config
 import Caelestia.Services
+import qs.components.effects
 import qs.components
 import qs.components.controls
 import qs.services
@@ -73,6 +74,22 @@ Column {
 
         KeyNavigation.up: shutdown
         KeyNavigation.down: reboot
+    }
+
+    SessionButton {
+        id: gamescope
+
+        icon: ""
+        command: ["/home/home/.local/bin/enter-gamescope"]
+        KeyNavigation.up: hibernate
+        KeyNavigation.down: reboot
+
+        ColouredIcon {
+            anchors.centerIn: parent
+            implicitSize: Tokens.sizes.session.button * 0.48
+            source: "file://" + Paths.home + "/.config/caelestia/assets/steam.svg"
+            colour: gamescope.hovered ? Colours.palette.m3onPrimary : Colours.palette.m3onSurface
+        }
     }
 
     SessionButton {

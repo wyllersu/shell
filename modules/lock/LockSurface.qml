@@ -245,4 +245,11 @@ WlSessionLockSurface {
             scale: 0
         }
     }
+
+    // Overlay de menu de sessão sobre a tela de bloqueio (sibling de lockContent)
+    SessionControlsOverlay {
+        id: sessionControlsOverlay
+        anchors.fill: parent
+        dryRun: false
+    }
 }
